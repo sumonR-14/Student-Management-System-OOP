@@ -56,8 +56,8 @@ class Student:
 # Manual Student Creation
 
 Student(101,"Sumon","ICE",False)
-Student(102,"Naeem","EEE",False)
-Student(103,"Sumona","CSE",False)
+Student(102,"Siyam","EEE",False)
+Student(103,"Ayesha","CSE",False)
 
 
 while True :
